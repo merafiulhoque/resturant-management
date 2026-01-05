@@ -167,7 +167,8 @@ export default function RestaurantApp() {
 
     let content = `
 ===========================================
-       RESTAURANT DAILY REPORT
+        YUMMY RESTAURANT 
+          DAILY REPORT
 ===========================================
 Date: ${todayDate}
 Generated: ${new Date().toLocaleString()}
@@ -468,9 +469,22 @@ TOTAL: ₹${bill.finalTotal.toFixed(2)}
   return (
     <div className="min-h-screen bg-gray-100 p-4">
       <div className="max-w-6xl mx-auto">
-        <div className="bg-blue-600 text-white p-6 rounded-lg shadow-lg mb-6">
-          <h1 className="text-3xl font-bold">🍽️ Restaurant Management</h1>
-          <p className="text-blue-100 mt-2">All data saves locally in your browser</p>
+        <div className="bg-linear-to-r from-orange-500 via-red-500 to-pink-500 text-white p-8 rounded-xl shadow-2xl mb-8 border-t-4 border-yellow-300">
+          <div className="flex items-center justify-between">
+            <div>
+              <h1 className="text-4xl font-black tracking-tight mb-2">
+                🍽️ Yummy Restaurant
+              </h1>
+              <p className="text-orange-50 text-lg font-medium mb-3">
+                Premium Culinary Excellence at Your Fingertips
+              </p>
+              <p className="text-yellow-100 text-sm flex items-center gap-2">
+                <span className="inline-block w-2 h-2 bg-yellow-300 rounded-full"></span>
+                Seamless dining management • Secure local storage • Instant synchronization
+              </p>
+            </div>
+            <div className="text-6xl opacity-80 animate-bounce">👨‍🍳</div>
+          </div>
         </div>
 
         <div className="flex flex-wrap gap-4 mb-6">
